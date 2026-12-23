@@ -20,7 +20,7 @@
 
 // API
 //weather
-const char apiKeyWeather[] = "7ddc20023cdd9038830ba467ab3fcd99";
+const char apiKeyWeather[] = "YOUR_OPENWEATHER_API_KEY";
 const char cityName[] = "City";  // Replace with the name of your city
 
 #endif
