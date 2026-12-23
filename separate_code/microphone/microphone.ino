@@ -266,7 +266,7 @@ void uploadFile(){
 
     HTTPClient client;
     String witApiUrl = "https://api.wit.ai/speech";
-    String witToken = "WXDGHVYAYIDCVOOKZIUTUSFMUESGCBFH";  // Sostituire con il tuo token Wit.ai
+    String witToken = "YOUR_WIT_AI_TOKEN";  // Sostituire con il tuo token Wit.ai
     client.begin(witApiUrl);
     client.addHeader("Authorization", "Bearer " + witToken);
     client.addHeader("Content-Type", "audio/wav");

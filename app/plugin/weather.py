@@ -59,7 +59,7 @@ class Weather:
             return data
 
 
-weather = Weather("7ddc20023cdd9038830ba467ab3fcd99")
+weather = Weather("YOUR_OPENWEATHER_API_KEY")
 
 
 @weather_bp.route('/weather/get_temperature', methods=['GET'])
